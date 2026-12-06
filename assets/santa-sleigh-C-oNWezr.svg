@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" fill="none">
+  <defs>
+    <linearGradient id="sleigh" x1="46" y1="105" x2="252" y2="192" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B83F49"/>
+      <stop offset="1" stop-color="#702732"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="127" y1="58" x2="204" y2="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D65B60"/>
+      <stop offset="1" stop-color="#A32F3B"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E4CC9A"/>
+      <stop offset="1" stop-color="#A47C50"/>
+    </linearGradient>
+    <g id="deer">
+      <!-- Antlers and ears frame the head, facing the direction of travel. -->
+      <path d="M94 41 87 17 89 6M88 25 76 16 73 7M87 18 98 11 101 3M103 39 106 18 118 7M108 20 119 20 126 13M110 15 107 5" stroke="#D8C49B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M95 48Q75 29 78 47L91 56M109 47Q122 28 122 44L112 55" fill="#A7855C"/>
+      <path d="M11 92 0 80 4 98 17 105" fill="#D8BD8F"/>
+      <path d="M39 109 26 135 8 148 15 153 38 139 53 116M66 110 75 137 98 144 99 151 68 144 52 117" stroke="#886544" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M26 112 31 139 19 164M77 107 94 124 118 117" stroke="#C5A074" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M16 165H23M117 117 124 119M8 151 14 155M96 148 102 151" stroke="#51473E" stroke-width="6" stroke-linecap="round"/>
+      <path d="M16 85C31 71 59 76 74 83L91 53C96 41 113 43 118 51L132 60C141 62 140 71 131 73L114 74 99 102C89 122 66 124 49 121 29 119 12 108 16 85Z" fill="url(#fur)"/>
+      <path d="M94 71 82 100C78 108 73 113 66 116" stroke="#EBD9B6" stroke-width="9" stroke-linecap="round"/>
+      <path d="M38 81C33 93 34 110 40 119M98 49 111 74" stroke="#853B42" stroke-width="5"/>
+      <path d="M40 89 85 94 107 65" stroke="#DAC18B" stroke-width="2"/>
+      <circle cx="109" cy="56" r="2.3" fill="#302E2A"/>
+      <circle cx="133" cy="66" r="4" fill="#943C43"/>
+      <circle cx="40" cy="102" r="4" fill="#E7CB88"/>
+      <path d="M23 87Q42 79 60 86" stroke="#EBD6AF" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+    </g>
+  </defs>
+  <!-- Fine golden reins connect the sleigh to the team. -->
+  <path d="M197 111C280 150 359 132 427 101S587 125 637 81 774 96 849 63" stroke="#CDB887" stroke-width="2" stroke-linecap="round"/>
+  <path d="M198 115C294 168 367 156 435 118S596 142 647 98 785 113 858 80" stroke="#CDB887" stroke-width="1.3" stroke-linecap="round" opacity=".7"/>
+  <!-- Gifts and a soft green sack tucked behind Santa. -->
+  <path d="M52 119C28 90 45 67 62 61L57 47 79 43 77 62C105 73 114 99 94 125Z" fill="#50695B"/>
+  <path d="M57 60 78 61M62 47 74 45" stroke="#CFB47C" stroke-width="3" stroke-linecap="round"/>
+  <rect x="77" y="87" width="39" height="39" rx="4" fill="#C5A56C" transform="rotate(-10 77 87)"/>
+  <path d="M93 85 100 124M77 103 116 96" stroke="#EEE1BF" stroke-width="5"/>
+  <path d="M94 85C74 78 88 64 95 83 99 61 114 73 96 85Z" stroke="#E9DAB5" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Santa: cap, beard, red coat and a hand holding the reins. -->
+  <path d="M123 128C118 97 125 78 148 77 173 75 185 103 185 135Z" fill="url(#coat)"/>
+  <path d="M146 91 148 132" stroke="#F2EBDD" stroke-width="10" stroke-linecap="round"/>
+  <path d="M123 120 181 121" stroke="#353535" stroke-width="9"/>
+  <rect x="145" y="115" width="15" height="13" rx="2" stroke="#D7B97C" stroke-width="3"/>
+  <path d="M164 95 183 111 201 107" stroke="#BC434D" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M186 109 190 109" stroke="#F2EBDD" stroke-width="17" stroke-linecap="round"/>
+  <path d="M198 107 205 106" stroke="#D5AF8D" stroke-width="11" stroke-linecap="round"/>
+  <ellipse cx="147" cy="63" rx="24" ry="25" fill="#E5BD9D"/>
+  <path d="M122 59C116 79 129 101 145 106 167 99 175 79 169 62L159 74 148 70 137 77Z" fill="#EAE8E0"/>
+  <path d="M144 70Q135 64 130 74M147 70Q157 63 163 73" stroke="#FFF7E9" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="148" cy="66" rx="6" ry="4.5" fill="#D99F88"/>
+  <circle cx="139" cy="58" r="1.6" fill="#403936"/>
+  <circle cx="157" cy="58" r="1.6" fill="#403936"/>
+  <path d="M123 46C126 22 145 14 165 24L181 45 162 38 160 48Z" fill="#BF414C"/>
+  <path d="M124 47Q144 39 165 48" stroke="#F1EBDD" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="181" cy="45" r="8" fill="#F1EBDD"/>
+  <!-- Curved sleigh body and polished gold runners. -->
+  <path d="M37 112C67 124 97 137 158 136L217 123C211 149 198 174 167 181H94C65 178 47 151 37 112Z" fill="url(#sleigh)"/>
+  <path d="M37 112C68 125 109 143 163 137L217 123" stroke="#D7BC86" stroke-width="5" stroke-linecap="round"/>
+  <path d="M92 181 84 200M169 180 179 200" stroke="#B39360" stroke-width="5" stroke-linecap="round"/>
+  <path d="M48 201H211C232 201 246 189 246 175 246 164 232 162 228 173" stroke="#DBC38D" stroke-width="6" stroke-linecap="round"/>
+  <path d="M77 156C94 173 117 170 128 157 136 148 146 148 153 156" stroke="#CEAB73" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="83" cy="155" r="3" fill="#E2C58D"/>
+  <use href="#deer" x="315" y="43"/>
+  <use href="#deer" x="525" y="23"/>
+  <use href="#deer" x="735" y="5"/>
+</svg>
