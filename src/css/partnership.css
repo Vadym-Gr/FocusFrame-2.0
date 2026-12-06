@@ -1,6 +1,7 @@
 .representative-card {
   display: grid;
   gap: 32px;
+  margin-top: 40px;
   padding: 28px 20px;
   border: 1px solid var(--color-border);
   border-radius: 30px;
@@ -20,7 +21,7 @@
   border-radius: 50%;
 }
 
-.representative-profile h2 {
+.representative-name {
   margin-top: 20px;
 }
 
@@ -70,6 +71,7 @@
   .representative-card {
     grid-template-columns: 220px minmax(0, 1fr);
     gap: 36px;
+    margin-top: 50px;
     align-items: center;
     padding: 40px 32px;
   }

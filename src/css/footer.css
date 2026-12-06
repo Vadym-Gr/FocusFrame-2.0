@@ -38,9 +38,19 @@
   display: flex;
   gap: 40px;
   margin-top: 40px;
+  min-width: 0;
   font-size: 14px;
   line-height: 18px;
   text-transform: uppercase;
+}
+
+.footer-links nav {
+  flex: 1;
+  min-width: 0;
+}
+
+.footer-navigation a {
+  overflow-wrap: anywhere;
 }
 
 .footer-socials,
@@ -171,7 +181,7 @@
   }
 
   .footer-links {
-    flex-shrink: 0;
+    flex: 1;
     gap: 25px;
     margin-top: 0;
   }

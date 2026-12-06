@@ -1,0 +1,33 @@
+.santa-ride {
+  position: fixed;
+  z-index: 55;
+  inset: auto 0 0;
+  height: 210px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.santa-ride-actor {
+  position: absolute;
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  left: 0;
+  width: clamp(360px, 55vw, 700px);
+  will-change: transform;
+}
+
+.santa-ride img {
+  width: 100%;
+  max-width: none;
+  height: auto;
+  filter: drop-shadow(0 5px 8px rgb(0 0 0 / 25%));
+}
+
+.santa-ride[data-direction='left'] img {
+  transform: scaleX(-1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .santa-ride {
+    display: none;
+  }
+}

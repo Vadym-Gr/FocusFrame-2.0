@@ -20,9 +20,6 @@ export function initNavigation() {
   let touchStart = null;
 
   function activate(id) {
-    id =
-      sections.find(section => section.id === id)?.dataset.navigationSection ??
-      id;
     if (activeId === id) return;
     activeId = id;
     links.forEach(link => {

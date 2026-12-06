@@ -173,17 +173,18 @@
 
   .desktop-navigation-list {
     display: flex;
-    gap: 28px;
+    flex-wrap: wrap;
+    gap: 4px 20px;
     align-items: center;
+    justify-content: flex-end;
   }
 
   .desktop-navigation .navigation-link {
     display: flex;
     align-items: center;
-    min-height: 58px;
-    padding-block: 10px;
-    hyphens: auto;
-    overflow-wrap: anywhere;
+    min-height: 24px;
+    padding-block: 2px;
+    white-space: nowrap;
     transition: color var(--transition-duration) var(--transition-easing);
   }
 
@@ -193,11 +194,5 @@
 
   .header-sign-up {
     width: 238px;
-  }
-}
-
-@media (min-width: 1440px) {
-  .desktop-navigation-list {
-    gap: 40px;
   }
 }
