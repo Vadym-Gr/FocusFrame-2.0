@@ -34,6 +34,10 @@
   width: fit-content;
 }
 
+.footer-address p {
+  overflow-wrap: anywhere;
+}
+
 .footer-links {
   display: flex;
   gap: 40px;
@@ -211,10 +215,6 @@
 
   .footer-identity {
     width: 287px;
-  }
-
-  .footer-address p {
-    white-space: nowrap;
   }
 
   .footer-links {
